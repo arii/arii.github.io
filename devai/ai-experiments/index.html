@@ -80,13 +80,13 @@
       "datePublished": "2026-08-15",
       "author": {
         "@type": "Person",
-        "@id": "https://arii.github.io/about#person",
+        "@id": "https://arii.github.io/about/#person",
         "name": "Ariel Anders, PhD",
         "url": "https://arii.github.io"
       },
       "publisher": {
         "@type": "Person",
-        "@id": "https://arii.github.io/about#person",
+        "@id": "https://arii.github.io/about/#person",
         "name": "Ariel Anders, PhD",
         "url": "https://arii.github.io"
       },
@@ -105,7 +105,7 @@
           "@type": "ListItem",
           "position": 2,
           "name": "DevAI & Software Systems",
-          "item": "https://arii.github.io/devai"
+          "item": "https://arii.github.io/devai/"
         },
         {
           "@type": "ListItem",
@@ -117,7 +117,7 @@
     },
     {
       "@type": "Person",
-      "@id": "https://arii.github.io/about#person",
+      "@id": "https://arii.github.io/about/#person",
       "url": "https://arii.github.io/about/",
       "name": "Ariel Anders, PhD",
       "jobTitle": "Robotics & AI Consulting Engineer",
@@ -155,8 +155,7 @@
     <noscript>
       <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     </noscript>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2398582836159289" crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="/assets/index-Cnp1D667.js"></script>
+    <script type="module" crossorigin src="/assets/index-B_WZPwv2.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-react-BD-e1e1Q.js">
     <link rel="stylesheet" crossorigin href="/assets/index-BThUbJbd.css">
   </head>
@@ -187,8 +186,8 @@ class WCSEvent(BaseModel):
 
 # Fallback generator for missing WSDC registry IDs
 def parse_registry_id(link_tag, event_name: str) -&gt; str:
-    if link_tag and 'href' in link_tag.attrs:
-        return link_tag['href'].split('/')[-1]
+    if link_tag and &#39;href&#39; in link_tag.attrs:
+        return link_tag[&#39;href&#39;].split(&#39;/&#39;)[-1]
     return f&quot;tmp_{hash(event_name)}&quot;</code></pre>
 <p>The pipeline runs on a weekly GitHub Actions cron job. Before committing changes to <code>public/data/event_queue.json</code>, it checks <code>git diff --staged</code> so commits only land when event data actually changes.</p>
 <pre><code class="language-yaml"># .github/workflows/wcs_etl.yml - Git diff guardrail
@@ -203,13 +202,13 @@ def parse_registry_id(link_tag, event_name: str) -&gt; str:
     fi</code></pre>
 <p>To prevent bundle bloat, the React client consumes this data via a custom <code>useWCSData</code> hook that asynchronously fetches <code>public/data/event_queue.json</code>:</p>
 <pre><code class="language-typescript">// src/features/research/useWCSData.ts
-import { useState, useEffect } from 'react';
+import { useState, useEffect } from &#39;react&#39;;
 
 export function useWCSData() {
   const [events, setEvents] = useState([]);
 
   useEffect(() =&gt; {
-    fetch('/data/event_queue.json')
+    fetch(&#39;/data/event_queue.json&#39;)
       .then(res =&gt; res.json())
       .then(data =&gt; setEvents(data))
       .catch(err =&gt; console.error(&quot;Failed to load WCS events&quot;, err));
@@ -228,14 +227,14 @@ export function useWCSData() {
 <pre><code class="language-typescript">// sync/printful.ts - Automated variant payload creation
 export async function syncProductVariant(variantId: number, printFileUrl: string) {
   const res = await fetch(`https://api.printful.com/store/products/${variantId}`, {
-    method: 'PUT',
+    method: &#39;PUT&#39;,
     headers: {
-      'Authorization': `Bearer ${process.env.PRINTFUL_API_KEY}`,
-      'Content-Type': 'application/json'
+      &#39;Authorization&#39;: `Bearer ${process.env.PRINTFUL_API_KEY}`,
+      &#39;Content-Type&#39;: &#39;application/json&#39;
     },
     body: JSON.stringify({
-      sync_product: { name: 'BoomTick Commemorative Apparel' },
-      sync_variants: [{ retail_price: '28.00', files: [{ type: 'default', url: printFileUrl }] }]
+      sync_product: { name: &#39;BoomTick Commemorative Apparel&#39; },
+      sync_variants: [{ retail_price: &#39;28.00&#39;, files: [{ type: &#39;default&#39;, url: printFileUrl }] }]
     })
   });
   return res.json();
