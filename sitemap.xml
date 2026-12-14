@@ -4,37 +4,73 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://arii.github.io/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image>
       <image:loc>https://arii.github.io/assets/roboticist.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://arii.github.io/consulting/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://arii.github.io/devai/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://arii.github.io/research/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://arii.github.io/about/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image>
       <image:loc>https://arii.github.io/assets/roboticist.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://arii.github.io/resume/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://arii.github.io/backup/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://arii.github.io/hrm/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://arii.github.io/boop/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://arii.github.io/SAD/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://arii.github.io/hrm-project-management/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://arii.github.io/sf-promises/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://arii.github.io/feels/</loc>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://arii.github.io/caffeinated/</loc>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://arii.github.io/backup/app/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://arii.github.io/devai/ai-experiments/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image>
       <image:loc>https://arii.github.io/assets/research/ai-experiments/wcs-scraper.webp</image:loc>
     </image:image>
@@ -47,7 +83,7 @@
   </url>
   <url>
     <loc>https://arii.github.io/research/boop-light-detector/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image>
       <image:loc>https://arii.github.io/assets/research/app_testing.webp</image:loc>
     </image:image>
@@ -154,7 +190,7 @@
   </url>
   <url>
     <loc>https://arii.github.io/devai/deployment-impact-analyzer/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image>
       <image:loc>https://arii.github.io/assets/studies/deployment-impact-analyzer/before.svg</image:loc>
     </image:image>
@@ -231,7 +267,7 @@
   </url>
   <url>
     <loc>https://arii.github.io/devai/hrm-architecture/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image>
       <image:loc>https://arii.github.io/assets/research/hrm/evolve1.webp</image:loc>
     </image:image>
@@ -317,7 +353,7 @@
   </url>
   <url>
     <loc>https://arii.github.io/devai/sf-promises/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image>
       <image:loc>https://arii.github.io/assets/research/sf-promises/verdict-board.webp</image:loc>
     </image:image>
