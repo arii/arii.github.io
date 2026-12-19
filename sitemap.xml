@@ -65,19 +65,6 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://arii.github.io/devai/ai-experiments/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <image:image>
-      <image:loc>https://arii.github.io/assets/research/ai-experiments/wcs-scraper.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://arii.github.io/assets/research/ai-experiments/ecommerce-automation.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://arii.github.io/assets/research/ai-experiments/blog-drafter.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://arii.github.io/devai/backup/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -229,22 +216,6 @@
   <url>
     <loc>https://arii.github.io/research/feels/</loc>
     <lastmod>2026-12-09</lastmod>
-  </url>
-  <url>
-    <loc>https://arii.github.io/devai/gitops-pr-reviewer/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <image:image>
-      <image:loc>https://arii.github.io/assets/research/boomtick-devai-tools/boomtick-arch.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://arii.github.io/assets/research/boomtick-devai-tools/boomtick-mcp-desktop.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://arii.github.io/assets/research/boomtick-devai-tools/boomtick-cli-audit.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://arii.github.io/assets/research/gitops-pr-reviewer-comment.webp</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://arii.github.io/research/graduate-engineering-projects/</loc>
@@ -406,6 +377,35 @@
     </image:image>
     <image:image>
       <image:loc>https://arii.github.io/images/studies/github-checkout-v7-release.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://arii.github.io/devai/ai-experiments/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://arii.github.io/assets/research/ai-experiments/wcs-scraper.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arii.github.io/assets/research/ai-experiments/ecommerce-automation.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arii.github.io/assets/research/ai-experiments/blog-drafter.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://arii.github.io/devai/gitops-pr-reviewer/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://arii.github.io/assets/research/boomtick-devai-tools/boomtick-arch.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arii.github.io/assets/research/boomtick-devai-tools/boomtick-mcp-desktop.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arii.github.io/assets/research/boomtick-devai-tools/boomtick-cli-audit.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arii.github.io/assets/research/gitops-pr-reviewer-comment.webp</image:loc>
     </image:image>
   </url>
 </urlset>
