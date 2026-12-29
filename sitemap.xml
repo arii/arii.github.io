@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://arii.github.io/sf-promises/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://arii.github.io/caffeinated/</loc>
@@ -324,9 +324,15 @@
   </url>
   <url>
     <loc>https://arii.github.io/devai/sf-promises/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://arii.github.io/assets/research/sf-promises/verdict-board.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arii.github.io/assets/research/sf-promises/record-provenance.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arii.github.io/assets/research/sf-promises/charts.webp</image:loc>
     </image:image>
   </url>
   <url>
